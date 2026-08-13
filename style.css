@@ -1,0 +1,31 @@
+body{
+    background-color: rgb(185, 184, 240);
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+
+}
+
+.korostus{
+    color: rgb(250, 6, 6);
+}
+
+h1{
+    color: rgb(30, 6, 245);
+}
+
+p{
+    font-size: 18px;
+}
+
+a{
+    color: blueviolet;
+}
+
+.kortti {
+    background-color: rgb(10, 240, 209);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
